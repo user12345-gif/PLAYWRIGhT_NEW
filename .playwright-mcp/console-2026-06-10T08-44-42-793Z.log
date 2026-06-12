@@ -1,0 +1,28 @@
+[    2164ms] [WARNING] Capacitor plugin "ChatNavigation" already registered. Cannot register plugins twice. @ https://staging.sync-np.davita.com/chunk-7SNOFKS5.js:0
+[    2164ms] [WARNING] Capacitor plugin "ChatNavigation" already registered. Cannot register plugins twice. @ https://staging.sync-np.davita.com/chunk-7SNOFKS5.js:0
+[    2173ms] [WARNING] Capacitor plugin "ChatNavigation" already registered. Cannot register plugins twice. @ https://staging.sync-np.davita.com/chunk-7SNOFKS5.js:0
+[    2215ms] [LOG] Interceptor: No token found for API call https://ssoint.davita.com/.well-known/openid-configuration @ https://staging.sync-np.davita.com/main-YUK33SUO.js:2
+[    3354ms] [LOG] Interceptor: No token found for API call https://ssoint.davita.com/pf/JWKS @ https://staging.sync-np.davita.com/main-YUK33SUO.js:2
+[    4558ms] [LOG] App running @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[    4569ms] [LOG] Running in browser, skipping biometric check. @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[    4573ms] [LOG] Interceptor: No token found for API call https://ssoint.davita.com/.well-known/openid-configuration @ https://staging.sync-np.davita.com/main-YUK33SUO.js:2
+[    4884ms] [LOG] OAuth loginUrl: https://ssoint.davita.com/as/authorization.oauth2?response_type=code&client_id=SYPHER_DEV_CLIENT&state=OHJFNmRFMjJraGU0SDlCWTlMTTVLc05UbDl2S0NfRkNvQk9Ob3Z-Y1FuWmVQ%3B%252Fdashboard%252Fmessage&redirect_uri=https%3A%2F%2Fstaging.sync-np.davita.com&scope=openid%20profile&code_challenge=hyyoYRf-eoEBZsoRgdh1RraxjYuhJJPjf3SIfTzyd5A&code_challenge_method=S256&nonce=OHJFNmRFMjJraGU0SDlCWTlMTTVLc05UbDl2S0NfRkNvQk9Ob3Z-Y1FuWmVQ @ https://staging.sync-np.davita.com/chunk-IGXCVG2K.js:107
+[    4884ms] [LOG] redirectUri: https://staging.sync-np.davita.com @ https://staging.sync-np.davita.com/chunk-IGXCVG2K.js:107
+[    4885ms] [LOG] customParams: {} @ https://staging.sync-np.davita.com/chunk-IGXCVG2K.js:107
+[    4885ms] [LOG] Embedded oathservice login /dashboard/message {} @ https://staging.sync-np.davita.com/chunk-IGXCVG2K.js:107
+[    4897ms] [LOG] Interceptor: No token found for API call https://ssoint.davita.com/pf/JWKS @ https://staging.sync-np.davita.com/main-YUK33SUO.js:2
+[    5221ms] [LOG] handleDoneLoading called - Token exists: false @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[    5221ms] [LOG] Is Mobile Platform: false @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[    5221ms] [LOG] Web platform: Setting up idle timeout management @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[    5221ms] [LOG] Idle configuration: idle=32280s, timeout=120s @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[    5222ms] [LOG] Resetting idle timer and starting watch @ https://staging.sync-np.davita.com/main-YUK33SUO.js:2
+[    5222ms] [LOG] Idle watcher started successfully @ https://staging.sync-np.davita.com/main-YUK33SUO.js:2
+[    5222ms] [WARNING] handleDoneLoading called but no access token found yet - skipping mobile token schedule @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[    5223ms] [LOG] sc_User ID: null @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[    5223ms] [LOG] accessToken null @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[    5223ms] [LOG] idToken null @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[    5223ms] [LOG] refreshToken null @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[    5223ms] [LOG] sc_userRole null @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[    5223ms] [LOG] sc_ADUSERNAME null @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[    6689ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://ssoint.davita.com/assets/scripts/captcha-utils.js:0
+[    6706ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://ssoint.davita.com/assets/scripts/captcha-script-loader.js:0

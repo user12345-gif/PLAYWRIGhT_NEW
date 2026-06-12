@@ -1,0 +1,45 @@
+[      26ms] [ERROR] GlobalErrorHandler caught: TypeError: Failed to fetch
+    at Object.dtAWF [as aWF] (https://staging.sync-np.davita.com/ruxitagentjs_ICA7NVfqrux_10337260526121002.js:252:131)
+    at Object.fetch (https://staging.sync-np.davita.com/ruxitagentjs_ICA7NVfqrux_10337260526121002.js:278:454)
+    at qa (https://staging.sync-np.davita.com/ruxitagentjs_ICA7NVfqrux_10337260526121002.js:277:285)
+    at https://staging.sync-np.davita.com/polyfills-S5OQBY5P.js:2:3206
+    at i.<computed> (https://staging.sync-np.davita.com/polyfills-S5OQBY5P.js:1:33152)
+    at https://staging.sync-np.davita.com/main-YUK33SUO.js:4:16713
+    at y.invoke (https://staging.sync-np.davita.com/polyfills-S5OQBY5P.js:1:25777)
+    at Object.onInvoke (https://staging.sync-np.davita.com/chunk-JUTQDROW.js:7:25311)
+    at y.invoke (https://staging.sync-np.davita.com/polyfills-S5OQBY5P.js:1:25717)
+    at k.run (https://staging.sync-np.davita.com/polyfills-S5OQBY5P.js:1:20617) @ https://staging.sync-np.davita.com/main-YUK33SUO.js:3
+[      94ms] [WARNING] Capacitor plugin "ChatNavigation" already registered. Cannot register plugins twice. @ https://staging.sync-np.davita.com/chunk-7SNOFKS5.js:0
+[      94ms] [WARNING] Capacitor plugin "ChatNavigation" already registered. Cannot register plugins twice. @ https://staging.sync-np.davita.com/chunk-7SNOFKS5.js:0
+[      95ms] [WARNING] Capacitor plugin "ChatNavigation" already registered. Cannot register plugins twice. @ https://staging.sync-np.davita.com/chunk-7SNOFKS5.js:0
+[     781ms] [LOG] App running @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[     802ms] [LOG] MainLayoutComponent: Starting initialization... @ https://staging.sync-np.davita.com/chunk-5JD5N6PI.js:0
+[     802ms] [LOG] MainLayoutComponent: initializeUser() called @ https://staging.sync-np.davita.com/chunk-5JD5N6PI.js:0
+[     809ms] [LOG] Running in browser, skipping biometric check. @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[    1218ms] [LOG] MainLayoutComponent: User initialization complete! @ https://staging.sync-np.davita.com/chunk-5JD5N6PI.js:0
+[    1473ms] [LOG] handleDoneLoading called - Token exists: false @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[    1473ms] [LOG] Is Mobile Platform: false @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[    1474ms] [LOG] Web platform: Setting up idle timeout management @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[    1474ms] [LOG] Idle configuration: idle=32280s, timeout=120s @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[    1474ms] [LOG] Resetting idle timer and starting watch @ https://staging.sync-np.davita.com/main-YUK33SUO.js:2
+[    1475ms] [LOG] Idle watcher started successfully @ https://staging.sync-np.davita.com/main-YUK33SUO.js:2
+[    1475ms] [WARNING] handleDoneLoading called but no access token found yet - skipping mobile token schedule @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[    1475ms] [LOG] sc_User ID: 0199ca08-e786-7ffb-9f0b-d273429377d7 @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[    1475ms] [LOG] accessToken null @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[    1475ms] [LOG] idToken null @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[    1475ms] [LOG] refreshToken null @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[    1475ms] [LOG] sc_userRole MSW @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[    1475ms] [LOG] sc_ADUSERNAME GARZOLA @ https://staging.sync-np.davita.com/main-YUK33SUO.js:0
+[    1570ms] [LOG] Token fetched for 0199ca08-e786-7ffb-9f0b-d273429377d7 @ https://staging.sync-np.davita.com/chunk-IGXCVG2K.js:107
+[    1574ms] [LOG] Inside waitForConnected @ https://staging.sync-np.davita.com/chunk-IGXCVG2K.js:107
+[    2482ms] [LOG] Connection successful @ https://staging.sync-np.davita.com/chunk-IGXCVG2K.js:107
+[    3012ms] [LOG] Generated new web session ID: web-02f330ff-2ddf-447d-9f9b-f2b66b6fcc1b @ https://staging.sync-np.davita.com/chunk-IGXCVG2K.js:107
+[    3013ms] [LOG] Active sessions after login (web): [Object, Object, Object, Object] @ https://staging.sync-np.davita.com/chunk-IGXCVG2K.js:107
+[    3316ms] [LOG] login success (local): true @ https://staging.sync-np.davita.com/chunk-IGXCVG2K.js:107
+[    3714ms] [LOG] keepAlive: updated activeSessions [{"id":"web-f910de05-b8cb-450f-9797-615556517987","lastSeen":"2026-06-10T08:59:10.705Z","platform":"web"},{"id":"web-4c9df5ab-2cf6-480c-9787-54b2bf65df42","lastSeen":"2026-06-10T08:54:21.237Z","platform":"web"},{"id":"web-2245e1fa-b84a-4940-ba29-2695744e4243","lastSeen":"2026-06-10T08:59:07.532Z","platform":"web"},{"id":"web-02f330ff-2ddf-447d-9f9b-f2b66b6fcc1b","lastSeen":"2026-06-10T09:01:12.833Z","platform":"web"}] @ https://staging.sync-np.davita.com/chunk-IGXCVG2K.js:107
+[    3714ms] [LOG] Total active sessions: 4 @ https://staging.sync-np.davita.com/chunk-IGXCVG2K.js:107
+[    3715ms] [LOG] Current session: web-02f330ff-2ddf-447d-9f9b-f2b66b6fcc1b @ https://staging.sync-np.davita.com/chunk-IGXCVG2K.js:107
+[    3715ms] [LOG] Other active sessions: 3 @ https://staging.sync-np.davita.com/chunk-IGXCVG2K.js:107
+[    3715ms] [LOG] ACTIVE SESSIONS STATUS - Total: 4, Current: web-02f330ff-2ddf-44..., Other: 3 @ https://staging.sync-np.davita.com/chunk-IGXCVG2K.js:107
+[    3715ms] [WARNING] TESTING: Other active sessions detected (3): web-f910de05-b8cb-45... (web), web-4c9df5ab-2cf6-48... (web), web-2245e1fa-b84a-49... (web) [Object, Object, Object] @ https://staging.sync-np.davita.com/chunk-IGXCVG2K.js:107
+[  481681ms] [LOG] App went to background, pausing keepAlive @ https://staging.sync-np.davita.com/chunk-IGXCVG2K.js:107
